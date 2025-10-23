@@ -1,0 +1,1 @@
+ALTER TABLE `users` MODIFY COLUMN `credits` real NOT NULL;

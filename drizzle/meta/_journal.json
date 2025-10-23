@@ -1,0 +1,132 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761120422218,
+      "tag": "0000_sticky_power_pack",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761120471592,
+      "tag": "0001_outstanding_squadron_sinister",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761120708920,
+      "tag": "0002_violet_aaron_stack",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1761121148161,
+      "tag": "0003_supreme_starfox",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1761121365022,
+      "tag": "0004_freezing_multiple_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1761123594120,
+      "tag": "0005_mysterious_deathstrike",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1761126142720,
+      "tag": "0006_whole_hannibal_king",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1761126787138,
+      "tag": "0007_fantastic_morph",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1761128343867,
+      "tag": "0008_warm_multiple_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1761128665505,
+      "tag": "0009_parallel_mulholland_black",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1761129778501,
+      "tag": "0010_outstanding_marvel_zombies",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1761130788425,
+      "tag": "0011_nasty_gateway",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "5",
+      "when": 1761136849548,
+      "tag": "0012_clever_whiplash",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "5",
+      "when": 1761137770670,
+      "tag": "0013_parallel_blue_blade",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "5",
+      "when": 1761139260215,
+      "tag": "0014_daily_warhawk",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "5",
+      "when": 1761154128670,
+      "tag": "0015_mean_annihilus",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "5",
+      "when": 1761157395458,
+      "tag": "0016_chunky_arachne",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "5",
+      "when": 1761157610034,
+      "tag": "0017_lonely_nova",
+      "breakpoints": true
+    }
+  ]
+}
